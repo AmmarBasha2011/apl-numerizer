@@ -3,7 +3,7 @@
  "package": "numerizer",
  "version": "1.0.0",
  "title": "مكتبة numerizer للغة APL",
- "description": "مكتبة numerizer للغة APL. كلمات عربية للغة APL تلف حزمة numerizer.",
+ "description": "تحويل الأعداد المكتوبة بالكلمات إلى قيم رقمية بأسماء عربية: المعالجة والتحقق.",
  "entry": "numerizer_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
